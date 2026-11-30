@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_ride">Ride recording and navigation</string>
+    <string name="recording_title">Recording your ride</string>
+    <string name="recording_stop">Stop</string>
+    <string name="nav_title">Riding to %1$s</string>
+    <string name="nav_end">End</string>
+</resources>

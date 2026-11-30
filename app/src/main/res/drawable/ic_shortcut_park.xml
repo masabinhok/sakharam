@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App shortcut icon: a "P" parking sign on a green circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#1E9E61" android:pathData="M24,24m-24,0a24,24 0 1,1 48,0a24,24 0 1,1 -48,0" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M18,14h7.5c4.1,0 7,2.7 7,6.6s-2.9,6.6 -7,6.6H22.5V34H18V14zM22.5,18v5.2h2.8c1.6,0 2.7,-1 2.7,-2.6s-1.1,-2.6 -2.7,-2.6H22.5z" />
+</vector>

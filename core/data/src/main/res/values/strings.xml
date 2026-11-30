@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_reminders">Reminders</string>
+    <string name="channel_reminders_desc">Service, oil, papers and tyre pressure</string>
+    <string name="channel_quick">Quick actions</string>
+    <string name="channel_quick_desc">A quiet notification to log fuel quickly</string>
+    <string name="notif_log_fuel">Log fuel</string>
+    <string name="notif_quick_title">Gati</string>
+    <string name="notif_quick_text">Filled up? Log it in seconds.</string>
+    <string name="notif_open">Open</string>
+    <string name="reminder_service">Service due</string>
+    <string name="reminder_oil">Engine oil change due</string>
+    <string name="reminder_tax">Vehicle tax renewal</string>
+    <string name="reminder_insurance">Insurance renewal</string>
+    <string name="reminder_licence">Licence renewal</string>
+    <string name="reminder_tyre_pressure">Check tyre pressure</string>
+    <string name="reminder_custom">Reminder</string>
+    <string name="reminder_due_text">Time to take care of your scooty.</string>
+    <string name="reminder_tyre_text">Front and rear: check when tyres are cold.</string>
+    <string name="paper_expired">%1$s has expired</string>
+    <string name="paper_expires_days">%1$s expires in %2$d days</string>
+    <string name="paper_expires_today">%1$s expires today</string>
+    <string name="paper_text">Renew it on time to avoid fines.</string>
+    <string name="part_due">%1$s is due for a change</string>
+    <string name="part_text">Check it at your next service.</string>
+    <string name="doc_bill_book">Bill book</string>
+    <string name="doc_licence">Driving licence</string>
+    <string name="doc_insurance">Insurance</string>
+    <string name="doc_tax">Tax receipt</string>
+    <string name="part_engine_oil">Engine oil</string>
+    <string name="part_air_filter">Air filter</string>
+    <string name="part_spark_plug">Spark plug</string>
+    <string name="part_cvt_belt">CVT belt</string>
+    <string name="part_brake_shoes">Brake shoes</string>
+    <string name="part_tyre_front">Front tyre</string>
+    <string name="part_tyre_rear">Rear tyre</string>
+    <string name="part_battery">Battery</string>
+</resources>

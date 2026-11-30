@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_reminders">रिमाइन्डर</string>
+    <string name="channel_reminders_desc">सर्भिस, तेल, कागजपत्र र टायरको हावा</string>
+    <string name="channel_quick">छिटो काम</string>
+    <string name="channel_quick_desc">छिटो इन्धन लग गर्न शान्त सूचना</string>
+    <string name="notif_log_fuel">इन्धन लग</string>
+    <string name="notif_quick_title">गति</string>
+    <string name="notif_quick_text">तेल हाल्नुभयो? सेकेन्डमै लग गर्नुहोस्।</string>
+    <string name="notif_open">खोल्नुहोस्</string>
+    <string name="reminder_service">सर्भिस गर्ने बेला भयो</string>
+    <string name="reminder_oil">इन्जिन तेल फेर्ने बेला भयो</string>
+    <string name="reminder_tax">सवारी कर नवीकरण</string>
+    <string name="reminder_insurance">बीमा नवीकरण</string>
+    <string name="reminder_licence">लाइसेन्स नवीकरण</string>
+    <string name="reminder_tyre_pressure">टायरको हावा जाँच्नुहोस्</string>
+    <string name="reminder_custom">रिमाइन्डर</string>
+    <string name="reminder_due_text">स्कुटीको हेरचाह गर्ने बेला भयो।</string>
+    <string name="reminder_tyre_text">अगाडि र पछाडि: टायर चिसो हुँदा जाँच्नुहोस्।</string>
+    <string name="paper_expired">%1$s को म्याद सकियो</string>
+    <string name="paper_expires_days">%1$s को म्याद %2$d दिनमा सकिन्छ</string>
+    <string name="paper_expires_today">%1$s को म्याद आज सकिन्छ</string>
+    <string name="paper_text">जरिवाना नलागोस्, समयमै नवीकरण गर्नुहोस्।</string>
+    <string name="part_due">%1$s फेर्ने बेला भयो</string>
+    <string name="part_text">अर्को सर्भिसमा जाँच गराउनुहोस्।</string>
+    <string name="doc_bill_book">बिलबुक</string>
+    <string name="doc_licence">सवारी चालक अनुमतिपत्र</string>
+    <string name="doc_insurance">बीमा</string>
+    <string name="doc_tax">कर रसिद</string>
+    <string name="part_engine_oil">इन्जिन तेल</string>
+    <string name="part_air_filter">एयर फिल्टर</string>
+    <string name="part_spark_plug">स्पार्क प्लग</string>
+    <string name="part_cvt_belt">CVT बेल्ट</string>
+    <string name="part_brake_shoes">ब्रेक सु</string>
+    <string name="part_tyre_front">अगाडिको टायर</string>
+    <string name="part_tyre_rear">पछाडिको टायर</string>
+    <string name="part_battery">ब्याट्री</string>
+</resources>

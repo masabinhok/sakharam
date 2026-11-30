@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Temporary photo the camera writes into before we import it. -->
+    <cache-path name="camera" path="camera/" />
+    <!-- Images we share (e.g. the profile card). -->
+    <cache-path name="share" path="share/" />
+</paths>

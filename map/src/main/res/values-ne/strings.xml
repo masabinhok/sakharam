@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_ride">यात्रा रेकर्डिङ र दिशानिर्देश</string>
+    <string name="recording_title">यात्रा रेकर्ड हुँदैछ</string>
+    <string name="recording_stop">रोक्नुहोस्</string>
+    <string name="nav_title">%1$s तर्फ</string>
+    <string name="nav_end">अन्त्य</string>
+</resources>

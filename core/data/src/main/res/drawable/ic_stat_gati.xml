@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small white notification icon: the Gati gauge. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M7.05,16.95 A7,7 0 1,1 16.95,16.95"
+        android:strokeWidth="2.2" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" />
+    <path android:pathData="M12,12 L15.5,8.5"
+        android:strokeWidth="2" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M12,12m-1.6,0a1.6,1.6 0 1,1 3.2,0a1.6,1.6 0 1,1 -3.2,0" />
+</vector>
